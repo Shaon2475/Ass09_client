@@ -2,8 +2,8 @@
 
 **Purpose:** MentorLagbe is a smart tuition and mentorship platform. Tutors post tuition batches, admins approve them, students search, apply and track status, and both roles can upgrade to a Pro plan with Stripe.
 
-- **Live site:** https://YOUR-CLIENT-URL
-- **Server repo:** https://github.com/YOUR-NAME/mentorlagbe-server
+
+- **Server repo:** https://github.com/Shaon2475/Ass09_server.git
 - **Admin:** admin@mentorlagbe.com / Admin@123
 - **Tutor (free):** tutor1@mentorlagbe.com / Tutor@123 | **Tutor (Pro):** tutor4@mentorlagbe.com / Tutor@123
 - **Student:** student@mentorlagbe.com / Student@123
